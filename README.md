@@ -6,13 +6,13 @@
 
 [下载管理器 2.4.0](https://github.com/D0unai/Silksong-Mods/releases/download/SilkManager-2.4.0/SilkManager-2.4.0.zip) · [所有发布记录](https://github.com/D0unai/Silksong-Mods/releases)
 
-已装旧工坊时，退出游戏，打开「更新中心」，点击「检查更新」→「更新并重启」。重启后，在「我的模组」点「全部更新」，只会升级已安装的模组。
+只更新环取时，先退出游戏，在工坊「我的模组」点「检查更新」，再点环取旁的「更新」。也可点「全部更新」升级已安装且有新版的模组。工坊自身的「更新并重启」在「更新中心」单独操作，更新环取无需先升级工坊。
 
 首次使用请完整解压管理器 ZIP 到可写目录，打开 **SilkManager.exe**，检查更新后按需安装。无需登录 GitHub。训练场要求已有 BepInEx 5，环取和丝艺安装包中均有附带。
 
 | 单独下载 | 版本 | 玩法 |
 |---|---|---|
-| [猎手环取辅助](https://github.com/D0unai/Silksong-Mods/releases/download/RingAssist-6.23.0/RingAssist-6.23.0.zip) | 6.23.0 候选版 | 下劈后按原版弹高和余速选择过身或原侧接刀。取消额外免伤与拼刀延长，保留原版冲刺和冷却 |
+| [猎手环取辅助](https://github.com/D0unai/Silksong-Mods/releases/download/RingAssist-6.23.1/RingAssist-6.23.1.zip) | 6.23.1 候选版 | 折返时择机提前横冲，远距回刀先核对冷却和刀距。补步前复查尖刺和其他敌人，保留原版受伤判定 |
 | [丝艺兼容更新](https://github.com/D0unai/Silksong-Mods/releases/download/SilkArts-0.4.0/SilkArts-0.4.0.zip) | 0.4.0 | 旧版用户更新后释放 F7、F8 及自定义绑定。没装过丝艺无需安装 |
 | [钟心试炼场](https://github.com/D0unai/Silksong-Mods/releases/download/BellheartLab-1.6.0/BellheartLab-1.6.0.zip) | 1.6.0 稳定版 | 44 张人物卡可选 54 场。LT / RT 切场次，LB / RB 翻页。双摇杆或 F11 进出，X 切固定针伤，Y 切玩家无限生命 |
 
