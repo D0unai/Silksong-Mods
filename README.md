@@ -12,7 +12,7 @@
 
 | 单独下载 | 版本 | 玩法 |
 |---|---|---|
-| [猎手环取辅助](https://github.com/D0unai/Silksong-Mods/releases/download/RingAssist-6.22.5/RingAssist-6.22.5.zip) | 6.22.5 候选版 | 修正 AXX 和 AX 冲刚离开敌人身体时的接触判定。借弹起后预计来不及穿过时保留原侧出刀机会 |
+| [猎手环取辅助](https://github.com/D0unai/Silksong-Mods/releases/download/RingAssist-6.23.0/RingAssist-6.23.0.zip) | 6.23.0 候选版 | 下劈后按原版弹高和余速选择过身或原侧接刀。取消额外免伤与拼刀延长，保留原版冲刺和冷却 |
 | [丝艺兼容更新](https://github.com/D0unai/Silksong-Mods/releases/download/SilkArts-0.4.0/SilkArts-0.4.0.zip) | 0.4.0 | 旧版用户更新后释放 F7、F8 及自定义绑定。没装过丝艺无需安装 |
 | [钟心试炼场](https://github.com/D0unai/Silksong-Mods/releases/download/BellheartLab-1.6.0/BellheartLab-1.6.0.zip) | 1.6.0 稳定版 | 44 张人物卡可选 54 场。LT / RT 切场次，LB / RB 翻页。双摇杆或 F11 进出，X 切固定针伤，Y 切玩家无限生命 |
 
