@@ -12,7 +12,7 @@
 
 | 单独下载 | 版本 | 玩法 |
 |---|---|---|
-| [猎手环取辅助](https://github.com/D0unai/Silksong-Mods/releases/download/RingAssist-6.23.1/RingAssist-6.23.1.zip) | 6.23.1 候选版 | 折返时择机提前横冲，远距回刀先核对冷却和刀距。补步前复查尖刺和其他敌人，保留原版受伤判定 |
+| [猎手环取辅助](https://github.com/D0unai/Silksong-Mods/releases/download/RingAssist-6.23.2/RingAssist-6.23.2.zip) | 6.23.2 候选版 | 加速追身时保留弹高，择机落下回斩或原地接刀。复查命中反冲方向，伤害仍按原版结算 |
 | [丝艺兼容更新](https://github.com/D0unai/Silksong-Mods/releases/download/SilkArts-0.4.0/SilkArts-0.4.0.zip) | 0.4.0 | 旧版用户更新后释放 F7、F8 及自定义绑定。没装过丝艺无需安装 |
 | [钟心试炼场](https://github.com/D0unai/Silksong-Mods/releases/download/BellheartLab-1.6.0/BellheartLab-1.6.0.zip) | 1.6.0 稳定版 | 44 张人物卡可选 54 场。LT / RT 切场次，LB / RB 翻页。双摇杆或 F11 进出，X 切固定针伤，Y 切玩家无限生命 |
 
