@@ -12,7 +12,7 @@
 
 | 单独下载 | 版本 | 玩法 |
 |---|---|---|
-| [猎手环取辅助](https://github.com/D0unai/Silksong-Mods/releases/download/RingAssist-6.22.4/RingAssist-6.22.4.zip) | 6.22.4 候选版 | 连续下劈果子保留原版输入。AXX 和 AX 冲会先检查落点，AX 冲可反推收势 |
+| [猎手环取辅助](https://github.com/D0unai/Silksong-Mods/releases/download/RingAssist-6.22.5/RingAssist-6.22.5.zip) | 6.22.5 候选版 | 修正 AXX 和 AX 冲刚离开敌人身体时的接触判定。借弹起后预计来不及穿过时保留原侧出刀机会 |
 | [丝艺兼容更新](https://github.com/D0unai/Silksong-Mods/releases/download/SilkArts-0.4.0/SilkArts-0.4.0.zip) | 0.4.0 | 旧版用户更新后释放 F7、F8 及自定义绑定。没装过丝艺无需安装 |
 | [钟心试炼场](https://github.com/D0unai/Silksong-Mods/releases/download/BellheartLab-1.6.0/BellheartLab-1.6.0.zip) | 1.6.0 稳定版 | 44 张人物卡可选 54 场。LT / RT 切场次，LB / RB 翻页。双摇杆或 F11 进出，X 切固定针伤，Y 切玩家无限生命 |
 
@@ -22,7 +22,7 @@
 
 - 游戏目录未被识别时，在工坊设置中选择 Hollow Knight Silksong.exe。
 - 钟心试炼场 1.6.0 可在任意能正常休息的长椅旁或坐稳后按双摇杆或 F11 进入。无需先回钟心镇或交念珠，中止和结算会返回出发地点。键盘用 Q / E 切换同卡场次。保留旧版启停状态和配置，避免与原版 Bellheart Arena 重复安装。
-- 环取调校根据已安装版本显示选项。工坊内置环取 6.22.4 和丝艺兼容更新。离线更新时先导入签名清单（工坊、环取和丝艺用 feed.json，训练场用 training.json），再拖入对应的 ZIP。
+- 环取调校根据已安装版本显示选项。工坊 2.4.0 内置环取 6.22.4 和丝艺兼容更新，检查更新后可升级环取。离线更新时先导入签名清单（工坊、环取和丝艺用 feed.json，训练场用 training.json），再拖入对应的 ZIP。
 - 第三方导入支持单个 BepInEx 5 插件 DLL 或只附文字说明的单 DLL ZIP。仅启用已确认来源的插件。
 - 独立安装环取或丝艺时选择对应 Release 的 ZIP 附件，完整解压，打开 Setup.exe。不要选择 GitHub 自动生成的仓库快照。
 
