@@ -12,7 +12,7 @@
 
 | 单独下载 | 版本 | 玩法 |
 |---|---|---|
-| [猎手环取辅助](https://github.com/D0unai/Silksong-Mods/releases/download/RingAssist-6.23.5/RingAssist-6.23.5.zip) | 6.23.5 候选版 | 斜下 X 出手后，新按 RT 或第二次 X 可以一直按到回斩结束。A 用法不变，重新按键可改招。追身时横冲起步后可松摇杆，持续前推仍可能受伤 |
+| [猎手环取辅助](https://github.com/D0unai/Silksong-Mods/releases/download/RingAssist-6.23.6/RingAssist-6.23.6.zip) | 6.23.6 候选版 | 斜下 X 出手后，保持前推，按住 RT 或第二下 X 也能完成回斩。遇到追身时，首次落地可短暂收步轻跳。A 不变，新操作优先。无额外免伤，敌人折返时仍需改招 |
 | [丝艺兼容更新](https://github.com/D0unai/Silksong-Mods/releases/download/SilkArts-0.4.0/SilkArts-0.4.0.zip) | 0.4.0 | 旧版用户更新后释放 F7、F8 及自定义绑定。没装过丝艺无需安装 |
 | [钟心试炼场](https://github.com/D0unai/Silksong-Mods/releases/download/BellheartLab-1.6.0/BellheartLab-1.6.0.zip) | 1.6.0 稳定版 | 44 张人物卡可选 54 场。LT / RT 切场次，LB / RB 翻页。双摇杆或 F11 进出，X 切固定针伤，Y 切玩家无限生命 |
 
